@@ -264,4 +264,14 @@ footer {
     letter-spacing: 0.02em;
     white-space: nowrap;
   }
+
+  nav a[href="profile.html"] {
+    font-size: clamp(0.8rem, 4vw, 0.95rem);
+    white-space: nowrap;
+  }
+
+  .profile-link-section h2 {
+    font-size: clamp(0.9rem, 4.7vw, 1.2rem);
+    white-space: nowrap;
+  }
 }
