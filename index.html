@@ -4,197 +4,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>プロテアガーデン | Protea Garden</title>
-  <style>
-    /* 全体の雰囲気：生成り色の背景と深い緑の文字 */
-    body {
-      background-color: #f6f3eb;
-      color: #2c3e35;
-      font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
-      margin: 0;
-      padding: 0;
-      line-height: 1.8;
-    }
-
-    /* ヘッダー（タイトル部分） */
-    header {
-      text-align: center;
-      padding: 80px 20px 60px;
-      border-bottom: 1px dashed #a8b5a2;
-    }
-
-    h1 {
-      font-size: 2.5rem;
-      letter-spacing: 0.15em;
-      margin-bottom: 10px;
-      color: #1f3329;
-    }
-
-    .subtitle {
-      font-size: 0.95rem;
-      color: #c86d51; /* プロテアの花のようなテラコッタ色 */
-      letter-spacing: 0.2em;
-    }
-
-    /* ナビゲーション（メニュー） */
-    nav {
-      margin-top: 30px;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: #2c3e35;
-      margin: 0 15px;
-      font-size: 0.95rem;
-      border-bottom: 1px solid transparent;
-      transition: 0.3s;
-    }
-
-    nav a:hover {
-      color: #c86d51;
-      border-bottom: 1px solid #c86d51;
-    }
-
-    /* メインコンテンツの枠組み */
-    main {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 40px 20px;
-    }
-
-    /* 各セクションの装飾 */
-    section {
-      margin-bottom: 80px;
-    }
-
-    h2 {
-      font-size: 1.4rem;
-      color: #1f3329;
-      border-left: 4px solid #c86d51;
-      padding-left: 12px;
-      margin-bottom: 25px;
-    }
-
-    /* 好きなもの・作ったものを並べる自由なグリッド */
-    .garden-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 25px;
-    }
-
-    .card {
-      background-color: #fffdf9;
-      border: 1px solid #dcd6c8;
-      border-radius: 12px;
-      padding: 20px;
-      box-shadow: 2px 4px 12px rgba(44, 62, 53, 0.05);
-      transition: transform 0.3s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-    }
-
-    .photo-placeholder {
-      background-color: #e3e8e1;
-      height: 180px;
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #5c7065;
-      font-size: 0.85rem;
-      margin-bottom: 15px;
-    }
-
-    .tag {
-      display: inline-block;
-      background-color: #e8ece6;
-      color: #3b5246;
-      font-size: 0.75rem;
-      padding: 2px 10px;
-      border-radius: 20px;
-      margin-bottom: 8px;
-    }
-
-    /* 考えたこと（メモ・エッセイ風） */
-    .thought-note {
-      background-color: #fffdf9;
-      border-left: 3px solid #7a9483;
-      padding: 20px 25px;
-      margin-bottom: 20px;
-      border-radius: 0 8px 8px 0;
-    }
-
-    .date {
-      font-size: 0.8rem;
-      color: #888;
-    }
-
-    /* フッター */
-    footer {
-      text-align: center;
-      padding: 40px 20px;
-      font-size: 0.85rem;
-      color: #6b7c72;
-      border-top: 1px dashed #a8b5a2;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
   <header>
     <h1>プロテアガーデン</h1>
     <div class="subtitle">PROTEA GARDEN — 思考と好きなものが育つ場所</div>
     <nav>
-      <a href="#works">作ったもの・写真</a>
-      <a href="#thoughts">考えたこと</a>
-      <a href="#about">この庭について</a>
+      <a href="works.html">作ったもの・写真</a>
+      <a href="thoughts.html">考えたこと</a>
+      <a href="about.html">この庭について</a>
     </nav>
   </header>
-
   <main>
-    <section id="works">
-      <h2>作ったもの・好きな風景</h2>
+    <section>
+      <h2>庭の入口</h2>
       <div class="garden-grid">
-        <div class="card">
-          <div class="photo-placeholder">ここに写真や動画が入ります</div>
-          <span class="tag">写真</span>
-          <h3>最初の記録</h3>
-          <p>お気に入りの風景や、ふと心に残った瞬間の写真をここに飾ります。</p>
-        </div>
-        <div class="card">
-          <div class="photo-placeholder">ここに動画も埋め込めます</div>
-          <span class="tag">動画 / 作品</span>
-          <h3>制作のメモ</h3>
-          <p>自分で作ったものや、動かしてみた動画などを自由に並べられるスペースです。</p>
-        </div>
-        <div class="card">
-          <div class="photo-placeholder">お気に入りのアイテム</div>
-          <span class="tag">好きなもの</span>
-          <h3>集めたもの</h3>
-          <p>ジャンルにとらわれず、自分が「いいな」と思ったものを植えていきます。</p>
-        </div>
+        <a class="card" href="works.html">
+          <div class="photo-placeholder">作ったもの・写真</div>
+          <span class="tag">Works</span>
+          <h3>記録と作品</h3>
+          <p>風景や作品、お気に入りのものを置く場所です。</p>
+        </a>
+        <a class="card" href="thoughts.html">
+          <div class="photo-placeholder">考えたこと</div>
+          <span class="tag">Thoughts</span>
+          <h3>思考の断片</h3>
+          <p>日々の気づきや、頭の中に浮かんだアイデアを残します。</p>
+        </a>
+        <a class="card" href="about.html">
+          <div class="photo-placeholder">この庭について</div>
+          <span class="tag">About</span>
+          <h3>庭の物語</h3>
+          <p>この場所がどんな庭なのかを紹介します。</p>
+        </a>
       </div>
-    </section>
-
-    <section id="thoughts">
-      <h2>考えたこと（思考の断片）</h2>
-      <div class="thought-note">
-        <div class="date">2026.12.02</div>
-        <h3>プロテアガーデンを開園しました</h3>
-        <p>自分の頭の中にあるアイデアや、日々の気づき、好きなものを誰の目も気にせず自由に置いておける場所を作りたくて、このサイトを立ち上げました。</p>
-      </div>
-    </section>
-
-    <section id="about">
-      <h2>この庭について</h2>
-      <p>ここは、管理人の好きなもの・考えたこと・作ったものが自由に育つデジタル上の秘密基地です。季節ごとに植物が変わるように、この場所も少しずつ形を変えながら育っていきます。</p>
     </section>
   </main>
-
   <footer>
     &copy; 2026 プロテアガーデン / Protea Garden
   </footer>
-
 </body>
 </html>
