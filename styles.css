@@ -257,3 +257,11 @@ footer {
     gap: 14px;
   }
 }
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: clamp(1.8rem, 8.5vw, 2.1rem);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+}
